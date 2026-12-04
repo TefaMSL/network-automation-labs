@@ -1,0 +1,14 @@
+# Sanitized NetDevOps Lab Inventory (RFC 5737 documentation IPs)
+devices:
+  - name: core-rtr-01
+    host: 192.0.2.1
+    device_type: cisco_ios
+    role: core
+  - name: core-sw-01
+    host: 192.0.2.10
+    device_type: cisco_ios
+    role: distribution
+  - name: edge-rtr-01
+    host: 198.51.100.1
+    device_type: cisco_xe
+    role: edge

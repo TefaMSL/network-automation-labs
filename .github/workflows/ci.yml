@@ -1,0 +1,26 @@
+name: NetDevOps Lab CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test-labs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PyYAML
+        run: pip install PyYAML
+      - name: Syntax check & offline lab tests
+        run: |
+          python -m py_compile labs/*.py
+          python labs/01_ospf_bgp_health.py --mock
+          python labs/02_vlan_provisioner.py --vlans vlans.example.yaml --dry-run
+          python labs/03_acl_compliance_audit.py --config samples/core-sw-01.cfg

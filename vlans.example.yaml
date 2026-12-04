@@ -1,0 +1,17 @@
+# Desired VLAN state for Lab 02 (vlan_provisioner.py)
+vlans:
+  - id: 10
+    name: MGMT_INFRA
+    description: Out-of-band Infrastructure Management
+  - id: 20
+    name: CORP_USERS
+    description: Corporate Workstations
+  - id: 30
+    name: SERVERS_PROD
+    description: Production Virtualization & AD Servers
+  - id: 40
+    name: SECURITY_SIEM
+    description: Wazuh SIEM, IDS & Logging Appliances
+  - id: 99
+    name: GUEST_ISOLATED
+    description: Isolated Guest Wi-Fi
