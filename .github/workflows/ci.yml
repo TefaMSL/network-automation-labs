@@ -24,3 +24,4 @@ jobs:
           python labs/01_ospf_bgp_health.py --mock
           python labs/02_vlan_provisioner.py --vlans vlans.example.yaml --dry-run
           python labs/03_acl_compliance_audit.py --config samples/core-sw-01.cfg
+          python labs/04_firewall_backup.py --mock -o /tmp/fw_backups

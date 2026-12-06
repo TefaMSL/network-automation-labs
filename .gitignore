@@ -2,5 +2,6 @@
 __pycache__/
 *.py[cod]
 inventory.yaml
+firewall_backups/
 .env
 .DS_Store
